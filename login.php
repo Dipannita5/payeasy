@@ -1,4 +1,6 @@
 <?php
+// login.php - Logs a user in with mobile number and password.
+// Uses password_verify() and locks the form after too many failed attempts.
 require_once __DIR__ . '/config/database.php';
 require_once __DIR__ . '/includes/functions.php';
 
