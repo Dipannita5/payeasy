@@ -1,13 +1,8 @@
-# PayEasy — Digital Mobile Banking (Educational Demo)
+# PayEasy — Digital Mobile Banking 
 
 A full-stack demo of a mobile financial service built with **HTML, CSS, JavaScript, PHP, and MySQL**.
 
-> ⚠️ **This is an educational project.** All money, balances, and transactions are
-> simulated. It is **not** affiliated with, and does not represent, any real bank
-> or mobile financial service. Do not connect it to a real payment gateway or
-> present it as a real financial product.
 
----
 
 ## 1. Features
 
@@ -159,3 +154,13 @@ payeasy/
   `ini_set('display_errors', 1); error_reporting(E_ALL);` at the top of
   `config/database.php` while debugging (remove before any public deployment).
 - **"Table doesn't exist" error:** Re-import `database/schema.sql` via phpMyAdmin.
+
+---
+
+## 9. Team Members
+
+| Name | Responsibility |
+|------|----------------|
+| Dipannita | Registration, Login, Logout, Profile, Database setup |
+| Sadia | Send Money, Cash Out, Mobile Recharge, Dashboard |
+| Saba | Home page, Transaction History, UI Design (CSS, JavaScript) |
