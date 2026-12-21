@@ -1,4 +1,5 @@
 <?php
+// Update $DB_USER and $DB_PASS here if your MySQL setup is different from XAMPP defaults.
 /**
  * PayEasy - Database connection (PDO)
  * Educational demo project — simulated financial data only.
