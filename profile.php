@@ -1,4 +1,6 @@
 <?php
+// profile.php - Lets the user update name/email and change their password.
+// Access is limited to logged-in users via require_login().
 require_once __DIR__ . '/config/database.php';
 require_once __DIR__ . '/includes/functions.php';
 require_login();
