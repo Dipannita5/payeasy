@@ -1,4 +1,7 @@
-<?php
+<?php 
+// register.php - Creates a new user account.
+// Validates name, mobile number, email and password, then saves the user
+// with a hashed password and a demo starting balance.
 require_once __DIR__ . '/config/database.php';
 require_once __DIR__ . '/includes/functions.php';
 
