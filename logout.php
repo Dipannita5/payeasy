@@ -1,4 +1,5 @@
 <?php
+// logout.php - Clears the session and redirects the user to the login page.
 require_once __DIR__ . '/includes/functions.php';
 
 $_SESSION = [];
