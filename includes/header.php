@@ -3,6 +3,8 @@
  * PayEasy - Shared header / navigation
  * Expects config/database.php and includes/functions.php already loaded.
  */
+// header.php - Shared page header and navigation.
+
 $isLoggedIn = !empty($_SESSION['user_id']);
 $currentPage = basename($_SERVER['PHP_SELF']);
 ?>
