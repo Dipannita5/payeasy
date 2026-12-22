@@ -1,5 +1,5 @@
 <?php
-/ cash_out.php - Cash out via an agent with a 1.85% service charge.	Add description comment to cash_out.php
+// cash_out.php - Cash out via an agent with a 1.85% service charge.	Add description comment to cash_out.php
 
 require_once __DIR__ . '/config/database.php';
 require_once __DIR__ . '/includes/functions.php';
