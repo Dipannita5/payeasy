@@ -1,5 +1,5 @@
 <?php
-// send_money.php  -  Transfers money from one user to another using a database transaction.
+// send_money.php - Transfers money from one user to another using a database transaction.
 require_once __DIR__ . '/config/database.php';
 require_once __DIR__ . '/includes/functions.php';
 require_login();
