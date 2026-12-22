@@ -1,5 +1,6 @@
 </main>
 
+// footer.php - Shared page footer.
 <footer class="site-footer" id="contact">
   <div class="container footer-grid">
     <div>
