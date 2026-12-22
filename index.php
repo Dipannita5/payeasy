@@ -1,4 +1,5 @@
 <?php
+// index.php - Home page of PayEasy. 
 require_once __DIR__ . '/includes/functions.php';
 if (!empty($_SESSION['user_id'])) {
     header('Location: dashboard.php');
